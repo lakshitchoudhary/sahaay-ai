@@ -6,7 +6,7 @@ const output = JSON.parse(
   solc.compile(
     JSON.stringify({
       language: 'Solidity',
-      sources: { 'Relief.sol': { content: fs.readFileSync('Relief.sol', 'utf8') } },
+      sources: { 'Relief.sol': { content: fs.readFileSync('Relief.sol', 'utf8').replace(/\r\n?/g, '\n') } },
       settings: {
         evmVersion: 'shanghai',
         outputSelection: { '*': { '*': ['abi', 'evm.bytecode.object'] } },
