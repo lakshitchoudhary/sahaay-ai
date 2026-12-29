@@ -3,7 +3,7 @@
 **Code Solstice · Team Aloo bhukara**  
 Lakshit Choudhary and Vivaswat Kumar
 
-[Open the protected demo](https://sahaay-ai-nine.vercel.app) · [Six-slide pitch](docs/Pitch.pdf) · [Deployment](docs/HOSTING.md) · [Security](SECURITY.md)
+[Try the demo without signing in](https://sahaay-ai-nine.vercel.app) · [Six-slide pitch](docs/Pitch.pdf) · [Deployment](docs/HOSTING.md) · [Security](SECURITY.md)
 
 A family may evacuate before it can photograph damage or collect documents. Sahaay AI lets applicants report where damage occurred separately from their current location. A reviewer sees why the system flagged a report, can ask for more evidence, and can reconsider a refusal without making the family start again.
 

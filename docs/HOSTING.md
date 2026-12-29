@@ -1,4 +1,4 @@
-# Running the protected web demo
+# Running the web demo
 
 [Back to README](../README.md)
 
@@ -17,10 +17,10 @@ Both editions call the same FastAPI handlers in [app.py](../app.py). The browser
 
 ## Deploy from a clean checkout
 
-1. Create a Vercel project with the repository root as the working directory and framework set to Other. Keep authentication enabled for every environment. Review [vercel.json](../vercel.json) for the function routes and build settings.
+1. Create a Vercel project with the repository root as the working directory and framework set to Other. Use Standard Protection to allow anonymous access to the production domain and restrict preview URLs. Review [vercel.json](../vercel.json) for the function routes and build settings.
 2. Connect a **private** Blob store. Vercel provides `BLOB_READ_WRITE_TOKEN` to the function. Never put it into client JavaScript, logs or Git. Redeploy after connecting storage.
 3. Use Python 3.12 for the function. The build compiles [Relief.sol](../Relief.sol) and checks that its bytecode matches [contract.hex](../contract.hex). Only the allowlisted browser assets go into `public/`.
-4. Open `/api/health` while signed in. Expect `ledger` to report `py-evm` and `payments` to report `simulated`. Submit the example and reload. Try a failed payment and retry, then verify the receipt in Fund audit. In a second browser profile, confirm that the case is absent.
+4. Open `/api/health` on the production domain in a private window. Expect `ledger` to report `py-evm` and `payments` to report `simulated`. Submit the example and reload. Try a failed payment and retry, then verify the receipt in Fund audit. In a second browser profile, confirm that the case is absent.
 
 ## Persistence and verification
 
