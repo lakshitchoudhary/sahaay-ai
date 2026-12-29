@@ -1,0 +1,16 @@
+{
+  "name": "sahaay-ai",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Bilingual disaster relief casework and simulated settlement for India",
+  "scripts": {
+    "build": "node build.cjs",
+    "check": "node --check static/app.js && node --check static/hindi.js && node --check ledger.cjs && node --check mock-bank.cjs && npm run build",
+    "test": "python scripts/integration.py"
+  },
+  "dependencies": {
+    "ganache": "7.9.2",
+    "ethers": "^6.18.0",
+    "solc": "0.8.30"
+  }
+}

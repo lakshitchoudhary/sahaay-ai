@@ -1,0 +1,17 @@
+state/
+.env*
+node_modules/
+voice/
+.venv/
+experiment/
+docs/
+test_flow.py
+*.cmd
+*.ps1
+requirements-desktop.txt
+pnpm*
+static/crop.jpg
+static/farmer.jpg
+static/flood.jpg
+public/
+__pycache__/

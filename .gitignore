@@ -1,0 +1,16 @@
+state/
+.env*
+.vercel/
+node_modules/
+__pycache__/
+*.local
+voice/Release/
+voice/*.bin
+.venv/
+static/crop.jpg
+static/farmer.jpg
+static/flood.jpg
+public/
+*.sqlite*
+*.log
+

@@ -1,0 +1,9 @@
+fastapi==0.115.14
+numpy==2.2.6
+opencv-python-headless==4.11.0.86
+requests>=2.32,<3
+vercel==0.13.8
+eth-tester==0.13.0b1
+py-evm==0.12.1b1
+pycryptodome==3.23.0
+pywhispercpp==1.5.3

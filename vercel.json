@@ -1,0 +1,17 @@
+{
+  "regions": ["bom1"],
+  "framework": null,
+  "installCommand": "npm install --ignore-scripts --no-audit --no-fund",
+  "buildCommand": "node build.cjs",
+  "outputDirectory": "public",
+  "functions": {
+    "api/index.py": {
+      "maxDuration": 120,
+      "includeFiles": "{app.py,topics.py,cloud_*.py,contract.hex,static/road.jpg}"
+    }
+  },
+  "rewrites": [
+    { "source": "/api/:op", "destination": "/api/index" },
+    { "source": "/alerts", "destination": "/api/index" }
+  ]
+}
